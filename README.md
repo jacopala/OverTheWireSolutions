@@ -1,2 +1,4 @@
-# OverTheWireSolutions
-Personal notes/walkthroughs to OverTheWire Wargames
+Personal archive of solution methods for OverTheWire Wargames
+
+Goals:
+Better foundations in Linux, Cybersecurity, Github, etc...
